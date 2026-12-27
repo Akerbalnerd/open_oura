@@ -33,3 +33,8 @@ libc = "0.2"
 [features]
 default = ["ble"]
 ble = ["dep:btleplug", "dep:windows"]
+
+# The scanner drives the btleplug backend directly.
+[[example]]
+name = "rawscan"
+required-features = ["ble"]
